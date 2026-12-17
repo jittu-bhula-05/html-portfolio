@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ticket Booking Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            color: white;
+            font-family: Arial, sans-serif;
+
+            background: url("https://res.klook.com/image/upload/w_750,h_469,c_fill,q_85/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/xarrqb6zo9bdtc5jyzxx.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+
+        header {
+            border: 2px solid black;
+            background-color: rgba(234, 255, 6, 0.8);
+            padding: 15px;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 23px;
+            color: lightgreen;
+        }
+
+        .center {
+            display: flex;
+            justify-content: center;
+        }
+
+        .navbar01 {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar01 li a {
+            text-decoration: none;
+            font-size: 18px;
+            color: #00f6ff;
+            padding: 10px;
+        }
+
+        .navbar01 li a:hover {
+            background-color: rgb(194, 238, 72);
+            color: black;
+            border-radius: 5px;
+        }
+
+        .right {
+            display: flex;
+            gap: 10px;
+        }
+
+        button {
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .main {
+            width: 90%;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px;
+            border: 2px solid white;
+            border-radius: 10px;
+            background-color: rgba(0, 0, 0, 0.75);
+        }
+
+        .heading {
+            text-align: center;
+            color: rgb(19, 235, 55);
+            font-size: 32px;
+            margin: 15px 0 30px;
+        }
+
+        .inpu {
+            width: 100%;
+        }
+
+        .inpu input,
+        .inpu textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            font-size: 16px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .inpu textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        .submit {
+            width: 100%;
+            background-color: green;
+            color: white;
+            border: none;
+            font-size: 18px;
+        }
+
+        .submit:hover {
+            background-color: darkgreen;
+        }
+
+        @media(max-width: 700px) {
+            .navbar {
+                flex-direction: column;
+            }
+
+            .navbar01 {
+                justify-content: center;
+                gap: 5px;
+            }
+
+            .heading {
+                font-size: 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+
+            <div class="left">
+                <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+                     alt="Logo" width="50" height="50">
+
+                Ticket Booking
+            </div>
+
+            <div class="center">
+                <ul class="navbar01">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Booking</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+
+            <div class="right">
+                <button type="button">Call Us Now</button>
+                <button type="button">Email</button>
+            </div>
+
+        </div>
+    </header>
+
+    <div class="main">
+
+        <h1 class="heading">
+            Welcome to Our Ticket Booking Website
+        </h1>
+
+        <form class="inpu">
+
+            <input type="text" placeholder="Enter your name" required>
+
+            <input type="tel" placeholder="Enter your phone number" required>
+
+            <input type="email" placeholder="Enter your email" required>
+
+            <input type="number" placeholder="Enter your age" min="1" required>
+
+            <textarea placeholder="Enter your address"></textarea>
+
+            <button class="submit" type="submit">
+                Book Ticket
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
